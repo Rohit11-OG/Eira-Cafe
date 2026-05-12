@@ -1,0 +1,20 @@
+{
+  "name": "eira-cafe",
+  "version": "1.0.0",
+  "description": "Deploy-ready static website for Eira Bistro & Cafe",
+  "scripts": {
+    "dev": "http-server . -p 5500 -c-1",
+    "start": "http-server . -p 5500 -c-1",
+    "preview": "http-server . -p 4173 -c-1"
+  },
+  "keywords": [
+    "static-site",
+    "restaurant",
+    "threejs"
+  ],
+  "author": "Eira Bistro & Cafe",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
